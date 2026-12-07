@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>PAK PAKISTAN TOURNAMENT</title><meta name="theme-color" content="#06120d">
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>PAK PAKISTAN TOURNAMENT</title><meta name="theme-color" content="#06120d"><link rel="manifest" href="manifest.json"><link rel="icon" href="icon-192.png">
 <style>
 :root{--bg:#06120d;--c:#0d2218;--c2:#12301f;--t:#e8fff3;--m:#8fb8a2;--g:#12d66b;--cy:#22d3ee;--r:#ff5470;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media(prefers-color-scheme:light){:root:not([data-theme=dark]){--bg:#eefaf3;--c:#fff;--c2:#dff5e8;--t:#08241a;--m:#4b7560}}
@@ -111,4 +111,5 @@ function mkAdmin(){const e=v('ae').toLowerCase();if(!v('an1')||!e.includes('@')|
 function rpw(id){const p=prompt('New password (6+)');if(p&&p.length>=6){U(id).pw=p;log('reset admin pw');sv();alert('Done')}}
 setInterval(()=>{const b=$('bn');if(b){bi++;b.textContent=D.bn[bi%D.bn.length]}},3000);
 if(me&&me.role=='admin')pg='admin';R();
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 </script></body></html>
